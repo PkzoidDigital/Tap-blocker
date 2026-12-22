@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">TapGuard</string>
+    <string name="accessibility_service_label">TapGuard App Detector</string>
+    <string name="accessibility_service_description">Shows the touch-blocking overlay only when your selected app (default: TikTok Lite) is open. Reads only the active app package name and never accesses screen content, text, or personal data.</string>
+
+    <string name="nav_control">Control</string>
+    <string name="nav_adjust">Adjust</string>
+    <string name="nav_battery">Battery</string>
+
+    <string name="overlay_lock_position">Lock Position</string>
+    <string name="overlay_lock_short">Lock</string>
+    <string name="overlay_drag_hint">Drag to move</string>
+    <string name="overlay_resize_desc">Drag corner to resize overlay</string>
+    <string name="overlay_locked_toast">Overlay locked in place. Open TapGuard to unlock.</string>
+    <string name="overlay_permission_missing">Grant Appear on top permission first</string>
+    <string name="accessibility_service_missing">Enable TapGuard in Accessibility settings first</string>
+</resources>

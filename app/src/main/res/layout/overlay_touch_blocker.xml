@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlay_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_overlay_setup">
+
+    <!-- All setup chrome is hidden in Locked Mode so the box stays invisible at alpha 0.02f -->
+    <FrameLayout
+        android:id="@+id/setup_chrome"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Centered drag hint & live dimensions readout -->
+        <LinearLayout
+            android:id="@+id/center_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="8dp">
+
+            <TextView
+                android:id="@+id/txt_overlay_dimensions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:shadowColor="#80000000"
+                android:shadowRadius="3"
+                android:text="220×220 px"
+                android:textColor="#FFFFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txt_overlay_hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:shadowColor="#80000000"
+                android:shadowRadius="3"
+                android:text="@string/overlay_drag_hint"
+                android:textColor="#E6FFFFFF"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- Quick Lock Position button inside the overlay -->
+        <LinearLayout
+            android:id="@+id/btn_lock_position"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/bg_lock_chip"
+            android:clickable="true"
+            android:contentDescription="@string/overlay_lock_position"
+            android:focusable="false"
+            android:gravity="center"
+            android:minHeight="40dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp">
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_lock_small" />
+
+            <TextView
+                android:id="@+id/txt_lock_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:singleLine="true"
+                android:text="@string/overlay_lock_position"
+                android:textColor="#FFFFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Bottom-right corner resize handle with 48dp minimum touch target -->
+        <FrameLayout
+            android:id="@+id/handle_resize"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="bottom|end"
+            android:contentDescription="@string/overlay_resize_desc">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="bottom|end"
+                android:layout_marginEnd="6dp"
+                android:layout_marginBottom="6dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_resize_corner" />
+        </FrameLayout>
+
+    </FrameLayout>
+</FrameLayout>
